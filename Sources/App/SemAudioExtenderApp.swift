@@ -55,21 +55,33 @@ private struct BridgePanel: View {
                 .padding(16)
             }
             Divider()
-            HStack {
-                Button {
-                    showingSettings.wrappedValue.toggle()
-                } label: {
-                    if showingSettings.wrappedValue {
-                        Label("К звуку", systemImage: "chevron.left")
-                    } else {
-                        Label("Настройки…", systemImage: "gearshape")
+            VStack(spacing: 8) {
+                Link(destination: URL(string: "https://github.com/isemenuha/SemAudioExtender")!) {
+                    Label {
+                        Text("Поставить звезду на GitHub")
+                    } icon: {
+                        Image(systemName: "star.fill")
+                            .foregroundStyle(.yellow)
+                            .accessibilityHidden(true)
                     }
+                    .font(.callout)
                 }
-                .buttonStyle(.borderless)
-                Spacer()
-                Button("Выйти") { NSApplication.shared.terminate(nil) }
+                HStack {
+                    Button {
+                        showingSettings.wrappedValue.toggle()
+                    } label: {
+                        if showingSettings.wrappedValue {
+                            Label("К звуку", systemImage: "chevron.left")
+                        } else {
+                            Label("Настройки…", systemImage: "gearshape")
+                        }
+                    }
                     .buttonStyle(.borderless)
-                    .keyboardShortcut("q", modifiers: .command)
+                    Spacer()
+                    Button("Выйти") { NSApplication.shared.terminate(nil) }
+                        .buttonStyle(.borderless)
+                        .keyboardShortcut("q", modifiers: .command)
+                }
             }
             .padding(.horizontal, 16)
             .padding(.vertical, 11)

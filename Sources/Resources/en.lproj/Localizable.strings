@@ -21,6 +21,7 @@
 "Обновить «%@»" = "Update “%@”";
 "Подключите и выберите оба выхода, чтобы сохранить профиль." = "Connect and select both outputs to save a profile.";
 "Разрешения на захват звука…" = "Audio Capture Permissions…";
+"Поставить звезду на GitHub" = "Star on GitHub";
 "Выберите устройство" = "Select a Device";
 "Устройство отключено" = "Device Disconnected";
 "Громкость" = "Volume";
