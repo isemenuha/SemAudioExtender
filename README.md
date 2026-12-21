@@ -32,9 +32,9 @@ Here the soundbar lags by **142 ms**, so Auto Sync delays the MacBook by the sam
 
 Keep the full stereo mix on your primary speakers and send a low-pass filtered signal to the secondary output. A bass-capable Bluetooth speaker or soundbar can act as a subwoofer while voices and cymbals stay clear on the MacBook.
 
-<img src="docs/images/bass-boost.png" width="400" alt="Bass Boost controls showing a 200 Hz cutoff, 3 dB gain, optional mono and protection below 35 Hz">
+<img src="docs/images/bass-boost.png" width="400" alt="Bass Boost controls showing a 200 Hz cutoff, 1 dB gain, optional mono and protection below 35 Hz">
 
-Start at **200 Hz** and **+3 dB**. If you hear too much of the vocal through the soundbar, lower **Cutoff**. If the bass feels thin, raise the cutoff a little before increasing **Gain**. The controls cover 40–1,000 Hz and 0–6 dB. The result depends on how low your speaker can play.
+Bass Boost defaults to **200 Hz** and **+1 dB**. If you hear too much of the vocal through the soundbar, lower **Cutoff**. If the bass feels thin, raise the cutoff a little before increasing **Gain**. The controls cover 40–1,000 Hz and 0–6 dB. The result depends on how low your speaker can play.
 
 *Screenshots show the English app interface with example devices and settings. The measured offset varies by setup.*
 

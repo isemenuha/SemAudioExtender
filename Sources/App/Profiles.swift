@@ -14,6 +14,7 @@ enum ListeningMode: String, Codable, CaseIterable, Identifiable {
 
 struct Profile: Codable, Equatable {
     static let defaultCutoff = 200.0
+    static let defaultBassBoost = 1.0
     static let cutoffRange = Double(BridgeMinimumCutoffHz)...Double(BridgeMaximumCutoffHz)
     static let delayRange = -Double(BridgeMaxDelayMS)...Double(BridgeMaxDelayMS)
 
@@ -37,8 +38,8 @@ struct Profile: Codable, Equatable {
     }
 
     var bassBoost: Double {
-        get { savedBassBoost ?? 3 }
-        set { savedBassBoost = bound(newValue, to: 0...6, fallback: 3).rounded() }
+        get { savedBassBoost ?? Self.defaultBassBoost }
+        set { savedBassBoost = bound(newValue, to: 0...6, fallback: Self.defaultBassBoost).rounded() }
     }
 
     mutating func normalize() {

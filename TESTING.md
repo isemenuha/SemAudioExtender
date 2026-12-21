@@ -40,7 +40,7 @@ Record the Mac model, macOS version, connection types, device models, sample rat
 2. **Full Range.** Try a MacBook and soundbar, then two Bluetooth speakers if both remain available. Mute each output separately. Listen for both vocals and bass on each. Check the master level and the Mac volume keys with Follow macOS Volume on and off.
 3. **Auto Sync.** Use speakers audible to the built-in microphone. Compare the same percussive passage before and after measurement. Repeat three times and record each offset. Swap primary and secondary and check the sign. Cancel during playback and confirm the previous mix returns.
 4. **Failure paths.** Try microphone denial and an inaudible speaker. Check that the prior offset survives. Use Test Sound and both 1 ms controls, including at the range limits.
-5. **Bass Boost.** Start at 200 Hz and +3 dB. Listen to the secondary alone, vary cutoff and check mono and protection. Confirm the primary retains the full mix. Compare Auto Sync in both modes.
+5. **Bass Boost.** Start at 200 Hz and +1 dB. Listen to the secondary alone, vary cutoff and check mono and protection. Confirm the primary retains the full mix. Compare Auto Sync in both modes.
 6. **Recovery.** Monitor diagnostics over a long session. Disconnect a speaker, reconnect it, sleep and wake the Mac, and change sample rate. Check the default output while the pair is unavailable and verify recovery afterward.
 7. **Preferences.** Save two profiles for a pair, switch between them, relaunch and check the saved values. Test language switching and launch at login. Confirm capture starts off.
 

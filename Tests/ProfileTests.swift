@@ -7,7 +7,7 @@ struct ProfileTests {
         var profile = Profile()
         precondition(profile.mode == .bass)
         precondition(profile.cutoff == 200)
-        precondition(profile.bassBoost == 3)
+        precondition(profile.bassBoost == 1)
         precondition(profile.followSystemVolume)
         profile.delay = 168
         profile.cutoff = 92
@@ -44,7 +44,7 @@ struct ProfileTests {
         upgraded.normalize()
         precondition(upgraded.cutoff == 180)
         precondition(upgraded.delay == 200)
-        precondition(upgraded.bassBoost == 3)
+        precondition(upgraded.bassBoost == 1)
         upgraded.cutoff = 100
         upgraded.normalize()
         precondition(upgraded.cutoff == 100)
