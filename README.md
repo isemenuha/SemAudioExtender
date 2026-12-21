@@ -6,7 +6,7 @@
 
 **Play your Mac’s audio through two outputs at once.** Choose two supported devices from the menu bar and adjust their volume independently. Use **Auto Sync** to measure and compensate for the delay between them with your Mac’s built-in microphone.
 
-Pair your MacBook speakers with a soundbar, combine USB speakers with an HDMI display, or use two Bluetooth speakers. Both devices must be available as separate audio outputs in macOS.
+Combine any two supported audio output devices, including wired and Bluetooth speakers.
 
 **Apple Silicon · macOS 14.2+ · No extra drivers or manual Audio MIDI Setup required**
 
