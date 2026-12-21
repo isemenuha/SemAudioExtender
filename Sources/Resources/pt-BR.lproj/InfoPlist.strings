@@ -1,0 +1,2 @@
+"NSAudioCaptureUsageDescription" = "SemAudioExtender usa o áudio do sistema para reproduzir som ao mesmo tempo nos alto-falantes do Mac e na saída selecionada.";
+"NSMicrophoneUsageDescription" = "SemAudioExtender usa o microfone durante a sincronização automática para medir o atraso entre as duas saídas de áudio.";

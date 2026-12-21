@@ -1,0 +1,2 @@
+"NSAudioCaptureUsageDescription" = "SemAudioExtender सिस्टम ऑडियो का इस्तेमाल करता है ताकि आवाज़ Mac के स्पीकर और चुने हुए आउटपुट, दोनों पर एक साथ बज सके।";
+"NSMicrophoneUsageDescription" = "SemAudioExtender ऑटो सिंक के दौरान दोनों ऑडियो आउटपुट के बीच का विलंब मापने के लिए माइक्रोफ़ोन इस्तेमाल करता है।";

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>SemAudioExtender</string>
+	<key>CFBundleExecutable</key>
+	<string>SemAudioExtender</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.soundlink.AudioBridge</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>SemAudioExtender</string>
+	<key>CFBundleIconFile</key>
+	<string>SemAudioExtender.icns</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.2.8</string>
+	<key>CFBundleVersion</key>
+	<string>25</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.2</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>SemAudioExtender uses system audio to play sound through your Mac speakers and the selected output at the same time.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>SemAudioExtender uses the microphone during automatic synchronization to measure the delay between your two audio outputs.</string>
+</dict>
+</plist>

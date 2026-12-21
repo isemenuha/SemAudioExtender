@@ -1,0 +1,46 @@
+SemAudioExtender Source-Available License, version 1.0
+
+Copyright (c) 2026 Ivan Semenukha. All rights reserved.
+
+1. Scope
+
+These terms cover the source code, scripts, tests, documentation and assets
+in this repository to the extent Ivan Semenukha owns or controls the rights
+to them. Third-party materials remain subject to their own terms.
+
+2. Review permission
+
+You may read, download and privately copy the materials solely to inspect
+the software, including for security and privacy review. For that purpose
+you may build the unmodified source locally, run the resulting build and
+run the included tests. Keep copyright and license notices with all copies.
+You may share your findings in your own words.
+
+3. Reserved rights
+
+Except as permitted above, by applicable law or by applicable hosting
+platform terms, you need prior written permission from Ivan Semenukha to
+modify, republish, redistribute, sublicense or sell these materials or
+builds, to incorporate them into another product, or to use a self-built
+copy for purposes beyond review. This includes both commercial and
+noncommercial projects. No rights to brand a product as SemAudioExtender
+are granted.
+
+Nothing here limits the rights GitHub and its users receive under GitHub's
+Terms of Service, including viewing and forking a public repository on GitHub.
+
+4. Official releases
+
+You may install and run official SemAudioExtender releases and use the
+features made available free of charge in those releases. Any paid features
+are subject to the separate terms offered with them. Access to the source
+does not grant a paid feature entitlement. Redistribution of official
+binaries requires prior written permission, subject to the exceptions above.
+
+5. Disclaimer
+
+To the extent permitted by law, the materials and software are provided
+"as is", without warranties of any kind, express or implied, including
+merchantability, fitness for a particular purpose and noninfringement.
+To the extent permitted by law, the author is not liable for claims or
+damages arising from their use. Mandatory statutory rights are unaffected.

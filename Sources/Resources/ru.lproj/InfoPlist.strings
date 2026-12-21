@@ -1,0 +1,2 @@
+"NSAudioCaptureUsageDescription" = "SemAudioExtender использует системный звук, чтобы одновременно воспроизводить его через динамики Mac и выбранную колонку.";
+"NSMicrophoneUsageDescription" = "SemAudioExtender использует микрофон при автосинхронизации, чтобы измерить задержку между двумя аудиовыходами.";

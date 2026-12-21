@@ -1,0 +1,2 @@
+"NSAudioCaptureUsageDescription" = "SemAudioExtender 使用系統音訊，以便同時透過 Mac 揚聲器與所選輸出播放聲音。";
+"NSMicrophoneUsageDescription" = "SemAudioExtender 在自動同步時使用麥克風測量兩個音訊輸出之間的延遲。";

@@ -1,0 +1,14 @@
+.build/
+dist/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+
+# Local publication notes, draft recordings and release files
+/.local/
+/GITHUB-LAUNCH.md
+/PUBLISHING.md
+*.dmg
+*.p12
+*.mobileprovision

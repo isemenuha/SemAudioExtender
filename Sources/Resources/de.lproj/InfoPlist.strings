@@ -1,0 +1,2 @@
+"NSAudioCaptureUsageDescription" = "SemAudioExtender verwendet den Systemton, um ihn gleichzeitig über die Mac-Lautsprecher und den ausgewählten Ausgang wiederzugeben.";
+"NSMicrophoneUsageDescription" = "SemAudioExtender verwendet das Mikrofon während der automatischen Synchronisierung, um die Verzögerung zwischen den Audioausgängen zu messen.";
