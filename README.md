@@ -16,7 +16,7 @@ Keep your MacBook speakers playing alongside a Bluetooth soundbar, or use the so
 
 <img src="docs/images/full-range.png" width="400" alt="Full Range selected with MacBook Pro Speakers and a Bluetooth soundbar, independent volume controls and Follow macOS Volume enabled">
 
-I built SemAudioExtender because I like the clear mids and highs of my MacBook speakers. I wanted to keep them playing when I connected a soundbar.
+Pair your MacBook speakers’ clear mids and highs with the stronger bass of a Bluetooth soundbar.
 
 Choose **Full Range** and adjust **Primary** and **Secondary** until the two speakers sound balanced. Use **Master** to turn them up or down together. Save the balance and timing as a profile for that pair.
 
