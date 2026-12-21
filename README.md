@@ -4,15 +4,15 @@
 
 # SemAudioExtender
 
-**Play audio through two speakers at once on your Mac.** Choose both outputs in the menu bar, then click **Auto Sync**. Your Mac’s built-in microphone measures the delay between the speakers so the app can bring them into sync.
+**Play your Mac’s audio through two outputs at once.** Choose two supported devices from the menu bar and adjust their volume independently. Use **Auto Sync** to measure and compensate for the delay between them with your Mac’s built-in microphone.
 
-Keep your MacBook speakers playing alongside a Bluetooth soundbar, or use the soundbar just for bass. You can also pair two Bluetooth speakers if macOS can play through both independently.
+Pair your MacBook speakers with a soundbar, combine USB speakers with an HDMI display, or use two Bluetooth speakers. Both devices must be available as separate audio outputs in macOS.
 
 **Apple Silicon · macOS 14.2+ · No extra drivers or manual Audio MIDI Setup required**
 
 [Mac releases](https://github.com/isemenuha/SemAudioExtender/releases) · [Quick start](#quick-start) · [Device compatibility](#device-compatibility) · [Privacy](#privacy) · [Source review](#source-review)
 
-## Full Range — play the same mix on both speakers
+## Full Range — play the same mix on both outputs
 
 <img src="docs/images/full-range.png" width="400" alt="Full Range selected with MacBook Pro Speakers and a Bluetooth soundbar, independent volume controls and Follow macOS Volume enabled">
 
@@ -20,7 +20,7 @@ Pair your MacBook speakers’ clear mids and highs with the stronger bass of a B
 
 Choose **Full Range** and adjust **Primary** and **Secondary** until the two speakers sound balanced. Use **Master** to turn them up or down together. Save the balance and timing as a profile for that pair.
 
-## Auto Sync — correct Bluetooth speaker delay
+## Auto Sync — align playback across two outputs
 
 If one drum hit sounds like two taps, click **Auto Sync…**. Music fades while each speaker plays short tones in turn. The app measures the difference in arrival times, delays the faster speaker and restores your listening levels.
 
