@@ -18,6 +18,20 @@ The build produces a locally signed arm64 app. Signature verification checks the
 | [Profiles](Tests/ProfileTests.swift) | Device-pair settings, saved profiles, migration and system volume handling |
 | [Localization](Tests/LocalizationTests.swift) | Language selection, regional variants and English fallback |
 
+## Checking the drag-and-drop installer
+
+The DMG uses a Finder window with the app on the left and a link to Applications on the right. The packaging tools run on the build Mac only. With Python 3 installed, run the following from the repository root.
+
+```sh
+python3 -m venv .build/dmg-tools
+.build/dmg-tools/bin/python -m pip install -r Scripts/dmg/requirements.txt
+./Scripts/package.sh preview
+```
+
+The preview uses an ad hoc signature and a separate `-preview.dmg` filename. The script runs the tests, builds the app, creates a compressed read-only image, mounts it, verifies the app signature and checks the installer resources. Compare the printed SHA-256 digest with the release asset.
+
+For official releases, the maintainer runs `./Scripts/package.sh release` with `DEVELOPER_ID_APPLICATION` set to the signing identity and `NOTARY_PROFILE` set to a notarytool keychain profile. This mode signs the app with hardened runtime, signs the image, submits it to Apple, staples the ticket and checks Gatekeeper before exporting the final DMG.
+
 ## Checks with real devices
 
 Record the Mac model, macOS version, connection types, device models, sample rates and observed offset. Omit serial numbers, device UIDs and private audio from public reports.

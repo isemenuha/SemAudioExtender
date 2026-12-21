@@ -1,0 +1,16 @@
+format = "UDZO"
+filesystem = "HFS+"
+files = [defines["app"]]
+symlinks = {"Applications": "/Applications"}
+icon = "Sources/Resources/SemAudioExtender.icns"
+background = "Scripts/dmg/background.png"
+window_rect = ((180, 160), (640, 300))
+default_view = "icon-view"
+icon_size = 108
+text_size = 13
+icon_locations = {"SemAudioExtender.app": (136, 129), "Applications": (504, 129)}
+show_toolbar = False
+show_status_bar = False
+show_pathbar = False
+show_sidebar = False
+show_tab_view = False
