@@ -48,8 +48,6 @@ private struct BridgePanel: View {
                         }
                         Divider()
                         sync
-                        Divider()
-                        details
                     }
                 }
                 .padding(16)
@@ -260,6 +258,8 @@ private struct BridgePanel: View {
             Divider()
             Button("Разрешения на захват звука…") { controller.openPrivacy() }
                 .buttonStyle(.borderless)
+            Divider()
+            diagnostics
         }
     }
 
@@ -438,7 +438,7 @@ private struct BridgePanel: View {
         return String(localized: "Если Bluetooth-колонка запаздывает, сдвиньте ползунок вправо.")
     }
 
-    private var details: some View {
+    private var diagnostics: some View {
         DisclosureGroup("Диагностика") {
             VStack(alignment: .leading, spacing: 8) {
                 if controller.captureRate > 0 {
