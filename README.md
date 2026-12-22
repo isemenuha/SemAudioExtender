@@ -4,22 +4,13 @@
 
 # SemAudioExtender
 
-**Play audio through two output devices at once on macOS.** Choose any two supported outputs in the menu bar and set their volumes independently. Click **Auto Sync** to measure and correct the delay between them. For extra bass, switch the second output to **Bass Boost**.
+**Play audio through two devices at once on macOS.** Mix and match your Mac’s built-in speakers, wired devices, and Bluetooth devices in any supported combination.
+
+Adjust each output’s volume independently, use **Auto Sync** to correct the delay between them, or turn on **Bass Boost** to send only low frequencies to the second device.
 
 **Apple Silicon · macOS 14.2+ · No extra audio drivers required**
 
 [Download for macOS](https://github.com/isemenuha/SemAudioExtender/releases/latest) · [Quick start](#quick-start) · [Device compatibility](#device-compatibility) · [Privacy](#privacy) · [Source review](#source-review)
-
-## Ways to use two audio outputs on a Mac
-
-| Setup | What you can do |
-| --- | --- |
-| USB speakers + HDMI display | Play a presentation through your desk speakers and the display’s speakers at the same time. |
-| Wired speakers + Bluetooth speaker | Play music across a room and use Auto Sync to reduce the echo. |
-| Two Bluetooth speakers | Play the same music on both and adjust each speaker’s volume separately. |
-| MacBook speakers + soundbar | Keep the full mix on the MacBook and use the soundbar for bass only. |
-
-Both devices must be available to macOS as separate, active audio outputs.
 
 ## Full Range — play the same audio on both devices
 
