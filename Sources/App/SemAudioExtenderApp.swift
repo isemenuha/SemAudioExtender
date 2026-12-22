@@ -137,7 +137,7 @@ private struct BridgePanel: View {
     }
 
     private var routing: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 12) {
             heading("Аудиовыходы", icon: "speaker.wave.2")
             devicePicker("Основной", selection: Binding(
                 get: { controller.primaryUID }, set: controller.selectPrimary
@@ -165,6 +165,8 @@ private struct BridgePanel: View {
             .labelsHidden()
             .disabled(!controller.pairAvailable)
         }
+        .font(.callout)
+        .controlSize(.regular)
     }
 
     private var profileMenu: some View {
@@ -285,13 +287,16 @@ private struct BridgePanel: View {
     }
 
     private var levels: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 12) {
             heading("Громкость", icon: "slider.horizontal.3")
-            slider("Общая", value: field(\.master), range: 0...100, step: 1, unit: "%", labelWidth: outputLabelWidth)
+            HStack(spacing: 8) {
+                slider("Общая", value: field(\.master), range: 0...100, step: 1, unit: "%")
+                Color.clear.frame(width: 20, height: 0)
+                    .accessibilityHidden(true)
+            }
             outputLevel("Основной", level: field(\.primary), mute: field(\.primaryMuted))
             outputLevel("Дополнительный", level: field(\.external), mute: field(\.externalMuted))
             Toggle("Следовать громкости macOS", isOn: field(\.followSystemVolume))
-                .controlSize(.small)
                 .help("Клавиши громкости и выключение звука macOS действуют на оба выхода.")
             if controller.profile.followSystemVolume, controller.phase == .running {
                 Text(systemVolumeDescription)
@@ -299,6 +304,8 @@ private struct BridgePanel: View {
                     .foregroundStyle(.secondary)
             }
         }
+        .font(.callout)
+        .controlSize(.regular)
         .disabled(!controller.pairAvailable)
     }
 
@@ -313,7 +320,7 @@ private struct BridgePanel: View {
 
     private func outputLevel(_ label: LocalizedStringKey, level: Binding<Double>, mute: Binding<Bool>) -> some View {
         HStack(spacing: 8) {
-            slider(label, value: level, range: 0...100, step: 1, unit: "%", labelWidth: outputLabelWidth)
+            slider(label, value: level, range: 0...100, step: 1, unit: "%")
             Button {
                 mute.wrappedValue.toggle()
             } label: {
@@ -328,7 +335,7 @@ private struct BridgePanel: View {
     }
 
     private var bass: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 12) {
             heading("Низкие частоты колонки", icon: "waveform.path")
             slider("Срез", value: field(\.cutoff), range: Profile.cutoffRange, step: 5, unit: String(localized: "Гц"))
             slider("Усиление", value: field(\.bassBoost), range: 0...6, step: 1, unit: String(localized: "дБ"))
@@ -338,7 +345,6 @@ private struct BridgePanel: View {
                 Toggle("Защита ниже 35 Гц", isOn: field(\.subsonic))
                     .help("Ослабляет самые низкие частоты на внешней колонке.")
             }
-            .controlSize(.small)
             HStack {
                 Button("Срез по умолчанию") { controller.resetBassCutoff() }
                     .disabled(controller.profile.cutoff == Profile.defaultCutoff)
@@ -348,13 +354,14 @@ private struct BridgePanel: View {
                 }
                 .disabled(controller.phase != .running || controller.calibrating)
             }
-            .controlSize(.small)
         }
+        .font(.callout)
+        .controlSize(.regular)
         .disabled(!controller.pairAvailable)
     }
 
     private var sync: some View {
-        VStack(alignment: .leading, spacing: 8) {
+        VStack(alignment: .leading, spacing: 12) {
             heading("Синхронизация", icon: "metronome")
             Button(controller.calibrating
                    ? String(localized: "Остановить автосинхронизацию")
@@ -381,9 +388,10 @@ private struct BridgePanel: View {
                 Button("Сбросить") { controller.resetDelay() }
                     .disabled(controller.profile.delay == 0)
             }
-            .controlSize(.small)
             .disabled(controller.calibrating)
         }
+        .font(.callout)
+        .controlSize(.regular)
         .disabled(!controller.pairAvailable)
     }
 
@@ -391,7 +399,7 @@ private struct BridgePanel: View {
         let delay = controller.profile.delay
         let range = Profile.delayRange
         return HStack(spacing: 8) {
-            Text("Коррекция").frame(width: 75, alignment: .leading)
+            Text("Коррекция").frame(width: outputLabelWidth, alignment: .leading)
             Slider(value: steppedValue(field(\.delay), in: range, step: 1), in: range) { Text("Коррекция") }
                 .labelsHidden()
                 .accessibilityValue("\(Int(delay)) мс")
@@ -419,7 +427,6 @@ private struct BridgePanel: View {
                 .disabled(delay >= range.upperBound)
             }
         }
-        .controlSize(.small)
     }
 
     private var delayDescription: String {
@@ -472,9 +479,9 @@ private struct BridgePanel: View {
     }
 
     private func slider(_ label: LocalizedStringKey, value: Binding<Double>, range: ClosedRange<Double>,
-                        step: Double, unit: String, labelWidth: CGFloat = 75) -> some View {
+                        step: Double, unit: String) -> some View {
         HStack(spacing: 8) {
-            Text(label).frame(width: labelWidth, alignment: .leading)
+            Text(label).frame(width: outputLabelWidth, alignment: .leading)
             Slider(value: steppedValue(value, in: range, step: step), in: range) { Text(label) }
                 .labelsHidden()
                 .accessibilityValue(Text(verbatim: "\(Int(value.wrappedValue)) \(unit)"))
@@ -484,7 +491,6 @@ private struct BridgePanel: View {
                 .frame(width: 63, alignment: .trailing)
                 .accessibilityHidden(true)
         }
-        .controlSize(.small)
     }
 
     private func steppedValue(_ value: Binding<Double>, in range: ClosedRange<Double>,
