@@ -38,7 +38,7 @@ The defaults are **200 Hz** and **+1 dB**. Lower **Cutoff** if you hear vocals f
 
 ## Quick start
 
-1. Open the DMG, drag **SemAudioExtender** to **Applications** and launch it from there.
+1. Open the DMG, drag **SemAudioExtender** to **Applications** and launch it from there. If macOS can’t verify the app on first launch, go to **System Settings → Privacy & Security** and click **Open Anyway**.
 2. Click the waveform icon in the menu bar. Choose **Primary** and **Secondary** under **Audio Outputs**.
 3. Choose **Full Range** for the same mix on both devices. New pairs start in **Bass Boost**.
 4. Turn on the switch at the top and allow system audio capture when macOS asks.
