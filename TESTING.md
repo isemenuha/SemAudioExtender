@@ -2,7 +2,7 @@
 
 ## Automated checks
 
-Run the following on an Apple Silicon Mac with macOS 14.2 or newer and Xcode Command Line Tools.
+Run the following on an Intel or Apple Silicon Mac with macOS 14.2 or newer and Xcode Command Line Tools.
 
 ```sh
 ./Scripts/build.sh
@@ -10,13 +10,15 @@ Run the following on an Apple Silicon Mac with macOS 14.2 or newer and Xcode Com
 codesign --verify --strict dist/SemAudioExtender.app
 ```
 
-The build produces a locally signed arm64 app. Signature verification checks the local bundle's integrity. The test scripts use synthetic audio and simulated outputs.
+The build produces a locally signed universal app with arm64 and x86_64 executables. Signature verification checks the local bundle's integrity. The test scripts use synthetic audio and simulated outputs.
 
 | Suite | Coverage |
 | --- | --- |
 | [Engine](Tests/EngineTests.c) | Filter response at 44.1, 48 and 96 kHz, gain limiting, mute, mono, delay, clock drift, buffer recovery, shutdown and acoustic offset estimation |
 | [Profiles](Tests/ProfileTests.swift) | Device-pair settings, saved profiles, migration and system volume handling |
 | [Localization](Tests/LocalizationTests.swift) | Language selection, regional variants and English fallback |
+
+On Apple Silicon with Rosetta installed, run `TEST_ARCH=x86_64 ./Scripts/test.sh` to exercise the Intel binaries. Verify playback and microphone calibration separately on physical Intel hardware.
 
 ## Checking the drag-and-drop installer
 

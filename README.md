@@ -8,7 +8,7 @@
 
 Adjust each output’s volume independently, use **Auto Sync** to correct the delay between them, or turn on **Bass Boost** to send only low frequencies to the second device.
 
-**Apple Silicon · macOS 14.2+ · No extra audio drivers required**
+**Intel and Apple Silicon · macOS 14.2+ · No extra audio drivers required**
 
 [Download for macOS](https://github.com/isemenuha/SemAudioExtender/releases/latest) · [Quick start](#quick-start) · [Device compatibility](#device-compatibility) · [Privacy](#privacy) · [Source review](#source-review)
 
@@ -76,7 +76,7 @@ System audio capture routes sound to the selected outputs. Microphone access is 
 
 The source is available for inspection under the [SemAudioExtender Source-Available License](LICENSE). You may build and test an unmodified copy locally for review. Reuse in other projects and redistribution require permission, subject to the exceptions in the license.
 
-With Xcode Command Line Tools installed on an Apple Silicon Mac, run these commands from the repository root.
+With Xcode Command Line Tools installed on your Mac, run these commands from the repository root.
 
 ```sh
 ./Scripts/build.sh
