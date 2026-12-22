@@ -12,6 +12,14 @@ Adjust each output’s volume independently, use **Auto Sync** to correct the de
 
 [Download for macOS](https://github.com/isemenuha/SemAudioExtender/releases/latest) · [Quick start](#quick-start) · [Device compatibility](#device-compatibility) · [Privacy](#privacy) · [Source review](#source-review)
 
+<p align="center">
+  <a href="https://www.youtube.com/shorts/XWqPXDaN4fI">
+    <img src="docs/images/youtube-demo.png" width="216" alt="Watch SemAudioExtender play audio through MacBook speakers and a Bluetooth soundbar on YouTube">
+  </a>
+  <br>
+  <a href="https://www.youtube.com/shorts/XWqPXDaN4fI"><strong>▶ Watch the 52-second demo on YouTube</strong></a>
+</p>
+
 ## Full Range — play the same audio on both devices
 
 Use **Primary** and **Secondary** to balance the two outputs. **Master** adjusts both together. Save the volume levels and timing as a profile for that pair.
