@@ -157,11 +157,12 @@ struct UpdatePanel: View {
             }
             switch updates.status {
             case .available(let update):
-                Button {
-                    updates.download(update)
-                } label: {
-                    Label("Скачать обновление \(update.version)", systemImage: "arrow.down.circle")
+                HStack(spacing: 8) {
+                    Text("Доступна версия \(update.version)")
+                    Button("Скачать DMG") { updates.download(update) }
+                        .accessibilityLabel("Скачать обновление \(update.version)")
                 }
+                approvalHint
             case .downloading:
                 Text("Загрузка и проверка DMG…")
             case .failed(let update):
@@ -173,10 +174,7 @@ struct UpdatePanel: View {
                 Text("Перетащите приложение в «Программы», выберите «Заменить» и запустите его снова.")
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
-                Text("Если после обновления macOS снова блокирует запуск, откройте «Системные настройки» → «Конфиденциальность и безопасность» и нажмите «Все равно открыть».")
-                    .foregroundStyle(.secondary)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
+                approvalHint
                 Button("Выйти и открыть DMG") { updates.open(file) }
             case .openFailed:
                 Text("Не удалось открыть DMG.")
@@ -196,5 +194,13 @@ struct UpdatePanel: View {
             }
         }
         .font(.callout)
+    }
+
+    private var approvalHint: some View {
+        Text("Если после обновления macOS снова блокирует запуск, откройте «Системные настройки» → «Конфиденциальность и безопасность» и нажмите «Все равно открыть».")
+            .font(.caption)
+            .foregroundStyle(.secondary)
+            .multilineTextAlignment(.center)
+            .fixedSize(horizontal: false, vertical: true)
     }
 }

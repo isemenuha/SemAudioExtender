@@ -118,6 +118,8 @@
 "Запустите музыку" = "Reproduza música";
 "Скоро прозвучат тестовые сигналы." = "Os sinais de teste serão reproduzidos em breve.";
 "Проверять обновления ежедневно" = "Procurar atualizações diariamente";
+"Доступна версия %@" = "Versão %@ disponível";
+"Скачать DMG" = "Descarregar DMG";
 "Скачать обновление %@" = "Descarregar atualização %@";
 "Загрузка и проверка DMG…" = "A descarregar e verificar o DMG…";
 "Не удалось загрузить или проверить DMG." = "Falha ao descarregar ou verificar o DMG.";
