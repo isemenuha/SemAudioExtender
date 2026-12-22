@@ -117,3 +117,15 @@
 "Не удалось остановить микрофон" = "Impossible d’arrêter le microphone";
 "Запустите музыку" = "Lancez de la musique";
 "Скоро прозвучат тестовые сигналы." = "Les signaux de test vont bientôt retentir.";
+"Проверять обновления ежедневно" = "Rechercher les mises à jour chaque jour";
+"Скачать обновление %@" = "Télécharger la mise à jour %@";
+"Загрузка и проверка DMG…" = "Téléchargement et vérification du DMG…";
+"Не удалось загрузить или проверить DMG." = "Échec du téléchargement ou de la vérification du DMG.";
+"Релизы на GitHub" = "Versions sur GitHub";
+"Перетащите приложение в «Программы», выберите «Заменить» и запустите его снова." = "Glissez l’app dans Applications, choisissez « Remplacer », puis relancez-la.";
+"Выйти и открыть DMG" = "Quitter et ouvrir le DMG";
+"Проверка обновлений…" = "Recherche de mises à jour…";
+"Проверить обновления" = "Rechercher des mises à jour";
+"Установлена последняя версия." = "L’app est à jour.";
+"Не удалось проверить обновления." = "Impossible de rechercher des mises à jour.";
+"Не удалось открыть DMG." = "Impossible d’ouvrir le DMG.";

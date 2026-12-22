@@ -82,7 +82,10 @@ final class SessionController: NSObject, ObservableObject, NSApplicationDelegate
         return activePreset.entry.profile != profile || activePreset.entry.format != formatKey(primary, external)
     }
 
+    let updates = UpdateController()
+
     func applicationDidFinishLaunching(_ notification: Notification) {
+        updates.schedule()
         primaryUID = store.primaryUID
         externalUID = store.externalUID
         refreshDevices()

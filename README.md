@@ -68,9 +68,15 @@ SemAudioExtender supports physical audio outputs including built-in speakers, US
 - **No built-in microphone.** Use **Test Sound**. Move **Offset** right if the secondary speaker is late, or left if the primary is late.
 - **The echo came back.** Bluetooth buffering can change after reconnection. Run Auto Sync again, then fine-tune at your listening position. Aligning the speakers adds delay to the faster device and can affect lip sync with video.
 
+## Updates
+
+The app checks GitHub Releases daily. Open **Settings** to check manually or turn off automatic checks. When an update is available, click **Download Update**. The app checks the file size and SHA-256 digest against the GitHub release.
+
+Click **Quit and Open DMG** when you’re ready to stop playback. Drag SemAudioExtender into Applications, choose **Replace**, then reopen it.
+
 ## Privacy
 
-System audio capture routes sound to the selected outputs. Microphone access is used only for Auto Sync. Calibration samples are processed in memory. Audio stays on the Mac. The app saves device preferences and profiles locally and contains no telemetry.
+System audio capture routes sound to the selected outputs. Microphone access is used only for Auto Sync. Calibration samples are processed in memory. Audio stays on the Mac. Update checks and downloads connect to GitHub without sending audio or device profiles. The app saves device preferences and profiles locally and contains no telemetry.
 
 ## Source review
 

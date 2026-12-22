@@ -56,6 +56,7 @@ private struct BridgePanel: View {
             }
             Divider()
             VStack(spacing: 8) {
+                UpdatePanel(updates: controller.updates, settings: showingSettings.wrappedValue)
                 Link(destination: URL(string: "https://github.com/isemenuha/SemAudioExtender")!) {
                     Label {
                         Text("Поставить звезду на GitHub")
