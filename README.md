@@ -17,7 +17,7 @@ Adjust each output’s volume independently, use **Auto Sync** to correct the de
     <img src="docs/images/youtube-demo.png" width="216" alt="Watch SemAudioExtender play audio through MacBook speakers and a Bluetooth soundbar on YouTube">
   </a>
   <br>
-  <a href="https://www.youtube.com/shorts/XWqPXDaN4fI"><strong>▶ Watch the 52-second demo on YouTube</strong></a>
+  <a href="https://www.youtube.com/shorts/XWqPXDaN4fI"><strong>▶ Watch the demo on YouTube</strong></a>
 </p>
 
 ## Full Range — play the same audio on both devices
