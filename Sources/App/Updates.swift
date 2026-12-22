@@ -173,6 +173,10 @@ struct UpdatePanel: View {
                 Text("Перетащите приложение в «Программы», выберите «Заменить» и запустите его снова.")
                     .multilineTextAlignment(.center)
                     .fixedSize(horizontal: false, vertical: true)
+                Text("Если после обновления macOS снова блокирует запуск, откройте «Системные настройки» → «Конфиденциальность и безопасность» и нажмите «Все равно открыть».")
+                    .foregroundStyle(.secondary)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
                 Button("Выйти и открыть DMG") { updates.open(file) }
             case .openFailed:
                 Text("Не удалось открыть DMG.")

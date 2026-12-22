@@ -72,7 +72,7 @@ SemAudioExtender supports physical audio outputs including built-in speakers, US
 
 The app checks GitHub Releases daily. Open **Settings** to check manually or turn off automatic checks. When an update is available, click **Download Update**. The app checks the file size and SHA-256 digest against the GitHub release.
 
-Click **Quit and Open DMG** when you’re ready to stop playback. Drag SemAudioExtender into Applications, choose **Replace**, then reopen it.
+Click **Quit and Open DMG** when you’re ready to stop playback. Drag SemAudioExtender into Applications, choose **Replace**, then reopen it. If macOS asks for approval again, go to **System Settings → Privacy & Security** and click **Open Anyway**.
 
 ## Privacy
 

@@ -123,6 +123,7 @@
 "Не удалось загрузить или проверить DMG." = "No se pudo descargar o verificar el DMG.";
 "Релизы на GitHub" = "Versiones en GitHub";
 "Перетащите приложение в «Программы», выберите «Заменить» и запустите его снова." = "Arrastra la app a Aplicaciones, selecciona «Reemplazar» y vuelve a abrirla.";
+"Если после обновления macOS снова блокирует запуск, откройте «Системные настройки» → «Конфиденциальность и безопасность» и нажмите «Все равно открыть»." = "Si macOS vuelve a bloquear la app tras actualizarla, ve a Ajustes del Sistema → Privacidad y seguridad y haz clic en «Abrir igualmente».";
 "Выйти и открыть DMG" = "Salir y abrir el DMG";
 "Проверка обновлений…" = "Buscando actualizaciones…";
 "Проверить обновления" = "Buscar actualizaciones";
