@@ -81,5 +81,3 @@ open dist/SemAudioExtender.app
 ```
 
 The build script creates an ad hoc signed app for local review. See the [audio architecture](ARCHITECTURE.md) and [test guide](TESTING.md).
-
-Created by **Ivan Semenukha** · Tech enthusiast
