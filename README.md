@@ -50,9 +50,13 @@ Turn off the switch or choose **Quit** to return to regular macOS playback. **Se
 
 ⭐ If you find SemAudioExtender useful, support the project by giving it a star on GitHub.
 
+## How does it compare to Audio MIDI Setup?
+
+Apple’s [Multi-Output Device](https://support.apple.com/guide/audio-midi-setup/ams7c093f372/mac) plays the same audio through several devices. With SemAudioExtender, you pick two outputs in the menu bar. If one speaker sounds late, **Auto Sync** uses the built-in mic to measure the gap and delay the faster speaker. **Bass Boost** lets you send just the low frequencies to the second device.
+
 ## Device compatibility
 
-SemAudioExtender supports physical audio outputs including built-in speakers, USB audio interfaces, Bluetooth speakers, HDMI and DisplayPort displays with audio. You can select the devices directly in the app without creating a Multi-Output Device in Audio MIDI Setup.
+SemAudioExtender supports physical audio outputs including built-in speakers, USB audio interfaces, Bluetooth speakers, HDMI and DisplayPort displays with audio.
 
 - **Two Bluetooth devices** can play together if your Mac keeps both outputs active.
 - **Wired speakers** plugged into the headphone jack can replace the built-in output on some Macs. A USB audio adapter can provide a separate output.
