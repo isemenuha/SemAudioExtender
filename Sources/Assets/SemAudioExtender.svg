@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>SemAudioExtender</title>
+  <rect width="256" height="256" rx="58" fill="#32105C"/>
+  <g fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#28E7CD" d="M174 128 C197 128 194 161 217 161 H232"/>
+    <path stroke="#FFD448" d="M24 128 H38.72 L52 105 L65.93 157 L93.53 54 L118 202 L141 88 L156 128 H174 C197 128 194 95 217 95 H232"/>
+  </g>
+  <path transform="translate(165 55) scale(0.90)" fill="#FF4782" d="M0 -20 Q2 -2 20 0 Q2 2 0 20 Q-2 2 -20 0 Q-2 -2 0 -20Z"/>
+  <path transform="translate(62 198) scale(0.65)" fill="#28E7CD" d="M0 -20 Q2 -2 20 0 Q2 2 0 20 Q-2 2 -20 0 Q-2 -2 0 -20Z"/>
+</svg>

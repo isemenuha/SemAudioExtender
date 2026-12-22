@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Sources/Assets/SemAudioExtender.png" width="96" alt="SemAudioExtender app icon">
+  <img src="Sources/Assets/SemAudioExtender.png" width="128" height="128" alt="SemAudioExtender icon with a yellow waveform splitting into two outputs on a violet background">
 </p>
 
 # SemAudioExtender
