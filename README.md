@@ -57,6 +57,8 @@ The defaults are **200 Hz** and **+1 dB**. Lower **Cutoff** if you hear vocals f
 
 Turn off the switch or choose **Quit** to return to regular macOS playback. **Settings…** includes launch at login and interface language. Capture starts off at launch.
 
+⭐ If you find SemAudioExtender useful, support the project by giving it a star on GitHub.
+
 ## Device compatibility
 
 SemAudioExtender supports physical audio outputs including built-in speakers, USB audio interfaces, Bluetooth speakers, HDMI and DisplayPort displays with audio. You can select the devices directly in the app without creating a Multi-Output Device in Audio MIDI Setup.
